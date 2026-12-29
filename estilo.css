@@ -53,7 +53,7 @@ ol{counter-reset:n;margin-top:30px;display:grid;gap:20px}ol li{counter-increment
 .contato{background:var(--marinho);color:#fff}.contato .m{padding:clamp(56px,8vw,110px) 0;display:grid;gap:36px;align-items:center}
 .contato img{border-radius:28px;width:100%}dl{margin:28px 0 32px;display:grid;gap:14px}dl div{display:grid;grid-template-columns:110px 1fr;align-items:baseline;gap:12px}dt{color:var(--gelo)}dd{margin:0;font-size:clamp(21px,2vw,26px);font-weight:700}dd a{text-decoration:none;display:inline-block;padding:6px 0}dd a:hover{text-decoration:underline}
 .contato .bt{background:#fff;color:var(--azul)}.contato .bt:hover{background:var(--claro)}
-footer{background:var(--marinho);color:#fff;padding:8px 0 110px;font-size:15px}footer .m{border-top:2px solid #2D4A96;padding-top:32px;display:grid;gap:22px}footer .logo svg{width:250px}footer p{max-width:36em;color:#D3DFFF}
+footer{background:var(--marinho);color:#fff;padding:8px 0 110px;font-size:15px}footer .m{border-top:2px solid #2D4A96;padding-top:32px;display:grid;gap:22px}footer .logo svg{width:210px}footer p{max-width:36em;color:#D3DFFF}
 .barra{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:1.4fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#fff;box-shadow:0 -6px 24px #0a246322;transform:translateY(110%);transition:transform .25s}.barra.on{transform:none}.barra a{min-height:50px;border-radius:13px;display:grid;place-items:center;font-weight:700;text-decoration:none;background:var(--azul);color:#fff}.barra a+a{background:var(--claro);color:var(--azul)}
 
 /* pedido: uma pergunta por tela */
