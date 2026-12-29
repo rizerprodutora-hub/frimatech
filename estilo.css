@@ -75,7 +75,7 @@ label{display:block;margin-top:18px;font-weight:650}input,textarea{display:block
 .tela #enviar{position:sticky;bottom:14px;box-shadow:0 0 0 14px #fff}.tela .bt{margin-top:22px;width:100%;font-size:18px;min-height:58px}
 .resumo{margin-top:18px;border-top:4px solid var(--gelo)}.resumo div{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:center;border-bottom:2px solid var(--claro);min-height:52px;margin:0}.resumo dt{color:#3F5590;font-size:15px}.resumo dd{font-size:17px;font-weight:700;line-height:1.25;overflow-wrap:anywhere;padding:6px 0}.resumo button{background:none;border:0;min-height:48px;padding:0 4px;color:var(--azul);font-weight:700}
 
-@media(min-width:760px){.contato .m{grid-template-columns:1fr 1.15fr}.como .m{grid-template-columns:.85fr 1fr;gap:clamp(36px,6vw,90px)}.tela{padding:34px 48px 40px}.tela .bt{width:auto;min-width:300px}footer .m{grid-template-columns:auto 1fr;gap:60px;align-items:center}footer{padding-bottom:50px}.barra{display:none}
+@media(min-width:760px){.contato .m{grid-template-columns:1fr 1.15fr}.como .m{grid-template-columns:.85fr 1fr;gap:clamp(36px,6vw,90px)}.tela{padding:34px 48px 40px}.tela .bt{width:auto;min-width:300px}footer .m{grid-template-columns:auto 1fr auto;gap:60px;align-items:center}footer{padding-bottom:50px}.barra{display:none}
  dialog[open]{grid-template:1fr/minmax(260px,36%) 1fr}.lado{height:auto;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 24px 0;gap:0}.lado b{order:-1;align-self:flex-start;margin:34px 0 auto;font-size:clamp(28px,3vw,42px)}.lado img{height:min(56vh,480px);max-width:86%;margin-bottom:7vh}.luz{width:100%;height:80%}.lado::after{content:"";position:absolute;inset:auto 0 0;height:9vh;background:var(--fundo);z-index:-2}.cima{padding:12px 38px}}
 @media(min-width:900px){.prateleiras{grid-template-columns:1fr 1fr;row-gap:14px}summary{grid-template-columns:76px 1fr;cursor:default;pointer-events:none}summary::after{display:none}}
 @media(min-width:1000px){:root{--u:min(1px,calc((100vw - 40px)/1240),calc((100vh - 390px)/330))}.topo nav{display:flex}.topo .logo svg{width:196px}.topo header{margin-top:22px}.fala{margin-top:clamp(20px,5vh,56px)}
@@ -84,3 +84,6 @@ label{display:block;margin-top:18px;font-weight:650}input,textarea{display:block
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.lado.on .luz{opacity:1}}
 
 dd small{display:block;font-size:16px;font-weight:400;line-height:1.4}
+.ops.fotos .outro{display:block;grid-column:1/-1}
+.direto+.direto{padding-top:0}
+footer .feito{color:#fff;font-weight:700;text-underline-offset:4px;justify-self:start;padding:10px 0}

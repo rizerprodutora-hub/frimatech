@@ -10,7 +10,7 @@ window.DADOS={
   {id:'adega',nome:'Adega',g:'a',h:224,mh:104,w:285,H:462,p:['Não chega na temperatura','A luz ou o painel não funciona','Junta água por dentro','A porta não fecha direito','Faz barulho','Não liga']},
   {id:'micro-ondas',nome:'Micro-ondas',g:'o',h:110,mh:53,w:595,H:373,p:['Liga, mas não esquenta','Solta faísca','O prato não gira','Os botões não respondem','Faz barulho','Não liga']},
   {id:'purificador',nome:'Purificador de água',g:'o',h:186,mh:90,w:297,H:519,p:['A água não gela','Sai pouca água ou nenhuma','Está vazando água','Gosto ou cheiro diferente','Faz barulho','Não liga']}],
- outro:'Outro problema',revisao:'Funciona, mas quero uma revisão',
+ outro:'Outro problema',outroAp:'Outro aparelho',outraMarca:'Outra marca',revisao:'Funciona, mas quero uma revisão',
  tempo:['Começou hoje','Faz alguns dias','Faz mais de uma semana','Faz mais de um mês','Não sei dizer'],
  marcas:['Brastemp','Consul','Electrolux','LG','Samsung','Panasonic','Midea','Philco','Outra marca'],
  cidades:['Salvador','Camaçari','Lauro de Freitas','Outra cidade'],
