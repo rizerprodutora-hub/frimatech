@@ -1,3 +1,3 @@
-# Frimatech, estudo da Rizer
+# Frimatech
 
-Estudo de site feito pela Rizer com dados publicos. Nao e o site oficial da Frimatech.
+Site da Frimatech, assistência técnica de eletrodomésticos em Salvador, Camaçari e Lauro de Freitas.
